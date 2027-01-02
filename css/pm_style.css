@@ -49,7 +49,7 @@ a:focus{text-decoration:none;color:#cccccc;}
 .menu1{font-family:Helvetica, Arial, sans-serif;font-size:12px;font-style:normal;font-weight:bold;color:#999;text-decoration:none;background-color:#333;}
 .menu2{font-family:Helvetica, Arial, sans-serif;font-size:12px;font-style:normal;font-weight:normal;color:#999;text-decoration:none;background-color:#333;}
 .light{font-weight:400;}
-.navbar-custom{margin-bottom:0;border-bottom:1px solid rgba(255,255,255,.3);text-transform:uppercase;font-family:Montserrat, "Helvetica Neue",Helvetica,Arial,sans-serif;background-color:#151515;}
+.navbar-custom{margin-bottom:0;border-bottom:1px solid rgba(255,255,255,.3);text-transform:uppercase;font-family:Montserrat,Helvetica,Arial,sans-serif;background-color:#151515;}
 .navbar-custom .navbar-brand{font-weight:700;}
 .navbar-custom .navbar-brand:focus{outline:0;}
 .navbar-custom .navbar-brand .navbar-toggle{padding:4px 6px;font-size:16px;color:#151515;}
@@ -129,7 +129,7 @@ a:focus{text-decoration:none;color:#cccccc;}
 .download-section{padding:100px 0;}
 #map{height:400px;margin-top:250px;}
 }
-.btn{border-radius:0;text-transform:uppercase;font-family:Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;-webkit-transition:all .3s ease-in-out;-moz-transition:all .3s ease-in-out;transition:all .3s ease-in-out;}
+.btn{border-radius:0;text-transform:uppercase;font-family:Montserrat,Helvetica,Arial,sans-serif;font-weight:400;-webkit-transition:all .3s ease-in-out;-moz-transition:all .3s ease-in-out;transition:all .3s ease-in-out;}
 .btn-default{border:1px solid #42dca3;color:#42dca3;background-color:transparent;}
 .btn-default:hover,
 .btn-default:focus{border:1px solid #42dca3;outline:0;color:#000;background-color:#42dca3;}
